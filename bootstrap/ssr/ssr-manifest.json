@@ -1,0 +1,10 @@
+{
+  "resources/js/Layouts/AppLayout.vue": [],
+  "resources/js/Pages/Invoices/Create.vue": [],
+  "resources/js/Pages/Invoices/Edit.vue": [],
+  "resources/js/Pages/Invoices/Index.vue": [],
+  "resources/js/Pages/Invoices/Show.vue": [],
+  "resources/js/Pages/Invoices/Show.vue?vue&type=style&index=0&lang.css": [],
+  "resources/js/Pages/Welcome.vue": [],
+  "resources/js/ssr.js": []
+}
